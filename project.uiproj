@@ -1,0 +1,6 @@
+{
+  "Name": "REF_Employee_Onboarding_Automation",
+  "ProjectType": "Process",
+  "Description": "The Purpose of this project is automate Employee onboarding automation",
+  "MainFile": "Main.xaml"
+}
